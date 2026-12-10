@@ -15,7 +15,7 @@ npx skills add mohammadsafia/forge-skills --skill '*'
 ### Specific Skills
 
 ```bash
-npx skills add mohammadsafia/forge-skills --skill figma-to-code --skill review-code --skill create-api
+npx skills add mohammadsafia/forge-skills --skill forge:figma-to-code --skill forge:review-code --skill forge:create-api
 ```
 
 ### List Available Skills
