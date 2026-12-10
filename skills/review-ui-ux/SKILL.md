@@ -50,6 +50,11 @@ named `<screen>-<state>-<width>-<lang>.png`. Look at each one; a script that pas
 - RTL: mirrored layout, icons, popover sides, numbers and names reading correctly (see `forge:audit-rtl`).
 - Feedback: every action shows its result where the person is looking.
 
+For numeric rules to judge against, read the matching guideline skill: `forge:ui-visual-system` (spacing, type, color),
+`forge:ui-components` (controls, overlays, navigation), `forge:ux-states-and-flows` (states, forms, flows),
+`forge:data-display-ux` (tables, charts), `forge:interaction-motion-ux` (motion, touch, focus). The project's own tokens
+and decisions win over them.
+
 When no browser is available, review the code and screenshots you were given, and say that rendering was not seen.
 
 ## Step 4 — Walk It With the Keyboard
