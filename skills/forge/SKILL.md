@@ -293,6 +293,21 @@ Suggest `test-frontend` when new behavior has meaningful regression risk, but do
 
 When the host exposes additional skills, read `references/companion-skills.md` and use only companions that add a distinct capability. Forge must continue to work when none are installed.
 
+### UI/UX Guidelines
+
+These skills hold design rules, not a build workflow. Do not list them as separate steps. While running a UI skill, read the one that matches the screen and apply its rules; project tokens and decisions take precedence.
+
+| While running | Read |
+|---|---|
+| create-component | `forge:ui-components` |
+| create-form | `forge:ui-components`, `forge:ux-states-and-flows` |
+| create-table | `forge:data-display-ux` |
+| create-page, scaffold-feature | `forge:ux-states-and-flows`, `forge:ui-visual-system` |
+| design-system | `forge:ui-visual-system` |
+| add-motion | `forge:interaction-motion-ux` (timing and gestures; `add-motion` owns the Motion implementation) |
+
+For figma-to-code the design is the source of truth. Use these rules only for states and behavior the design does not show.
+
 ### Conflict Resolution
 
 When the request is ambiguous, ask **one** clarifying question before proceeding.

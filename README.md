@@ -2,7 +2,7 @@
 
 Professional agent skills for React + TypeScript development. Standards-driven code generation, review, and scaffolding.
 
-34 skills covering the full development lifecycle — from brainstorming, architecture, request routing, and Figma design to production code, UI/UX, performance, observability, testing, migration, security, and git workflow.
+39 skills covering the full development lifecycle — from brainstorming, architecture, request routing, and Figma design to production code, UI/UX, performance, observability, testing, migration, security, and git workflow.
 
 ## Install
 
@@ -84,6 +84,19 @@ npx skills update
 | `audit-dark-mode` | Find hardcoded colors that break in dark mode |
 | `audit-rtl` | Find directional styling issues for right-to-left support |
 | `audit-imports` | Check barrel usage, path aliases, import ordering |
+
+### UI/UX Guidelines
+Numeric design rules to apply while building a screen and to check while reviewing one. Project tokens and decisions take precedence.
+
+| Skill | Description |
+|-------|-------------|
+| `ui-visual-system` | Spacing, hierarchy, typography, color, dark mode, surfaces, icons, tokens, and generic-looking UI tells |
+| `ui-components` | Choice, states, and behavior of controls, overlays, navigation, search, and small components |
+| `ux-states-and-flows` | Loading, empty, error, and success states, forms, destructive actions, onboarding, SaaS screens, microcopy |
+| `data-display-ux` | Tables, density, status badges, number formatting, charts, pagination, bulk selection, boards, calendars |
+| `interaction-motion-ux` | Motion timing, view transitions, gestures, touch, inline editing, chat, scroll restoration, focus |
+
+These five are distilled from the public reels of [Design Motion](https://www.facebook.com/profile.php?id=61588326206046); each section links its source.
 
 ### Refactoring
 | Skill | Description |
